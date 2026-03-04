@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+.trae/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build & Packaging
+build/
+dist/
+packaging/
+*.spec
+
+# Environment & Secrets
+.env
+
+# Logs
+*.log
+service.log
+
+# Cache & Temp
+cache/
+temp_model_cache/
+logs/
+
+# Large Files & Archives
+*.zip
+pretrained_models.zip
+
+# Model files (too large for GitHub)
+*.ckpt
+*.pth
+*.bin
+*.onnx
+models/*/参考音频/
+
+# Pretrained models
+third_party/gpt_sovits_repo/GPT_SoVITS/pretrained_models/
+third_party/gpt_sovits_repo/GPT_SoVITS/text/ja_userdic/
+third_party/gpt_sovits_repo/GPT_SoVITS/text/G2PWModel/
+
+# Large textures (8192 resolution)
+assets/live2d/huohuo/huohuo.8192/
+
+# Test Audio (temporary)
+*.wav

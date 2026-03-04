@@ -1,0 +1,6 @@
+{
+    "model_name": "Tail",
+    "speaker_id": "tail",
+    "style": "angry",
+    "ckpt_path": "Tail.ckpt"
+}

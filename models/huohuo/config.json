@@ -1,0 +1,6 @@
+{
+    "model_name": "Huohuo",
+    "speaker_id": "huohuo",
+    "style": "scared",
+    "ckpt_path": "Huohuo.ckpt"
+}

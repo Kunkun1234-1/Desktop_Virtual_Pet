@@ -1,0 +1,18 @@
+{
+    "voice_mode_enabled": true,
+    "voice_volume": 1.0,
+    "voice_rate": 1.0,
+    "voice_pitch": 1.0,
+    "voice_name": "",
+    "voice_content": {
+        "notifications": true,
+        "dialogue": true,
+        "status": true,
+        "feedback": true
+    },
+    "body_rotation_strength": 0,
+    "clipboard_monitor_enabled": true,
+    "interaction_mode": "moe",
+    "voice_backend": "gpt_sovits",
+    "screen_awareness_enabled": false
+}

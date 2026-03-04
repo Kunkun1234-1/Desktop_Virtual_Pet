@@ -1,0 +1,1 @@
+{"GPT": {"v2": "models/huohuo/Huohuo.ckpt", "v1": "models/tail/Tail.ckpt"}, "SoVITS": {"v2": "gpt_sovits_repo/GPT_SoVITS/pretrained_models/s2G488k.pth", "v1": "/Users/wangkun/Documents/trae_projects/Desktop_Virtual_Pet/gpt_sovits_repo/GPT_SoVITS/pretrained_models/s2G488k.pth"}}

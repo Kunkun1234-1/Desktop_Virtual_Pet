@@ -1,0 +1,25 @@
+{
+    "voice_mode_enabled": true,
+    "voice_volume": 1.0,
+    "voice_rate": 1.2,
+    "voice_pitch": 1.0,
+    "voice_name": "Albert",
+    "voice_content": {
+        "notifications": true,
+        "dialogue": true,
+        "status": true,
+        "feedback": true
+    },
+    "body_rotation_strength": 0,
+    "system_monitor_enabled": false,
+    "edge_docking_enabled": false,
+    "clipboard_monitor_enabled": true,
+    "interaction_mode": "moe",
+    "voice_guide_shown": true,
+    "voice_uri": "Albert",
+    "voice_backend": "gpt_sovits",
+    "edge_voice": "zh-CN-XiaoxiaoNeural",
+    "gpt_sovits_speaker": "huohuo",
+    "ai_model_type": "simple",
+    "screen_awareness_enabled": true
+}

@@ -1,0 +1,60 @@
+{
+    "Type": "Live2D Expression",
+    "Parameters": [
+        {
+            "Id": "Param107",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param108",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param106",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param119",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param120",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param121",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param122",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param63",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param127",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param99",
+            "Value": 0,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "Param124",
+            "Value": 0,
+            "Blend": "Overwrite"
+        }
+    ]
+}
